@@ -20,8 +20,11 @@ Inner dimensions of the case=> 4.5cm (length), 2.8cm (width), 2.3cm (height)
 4. Switch=> connected at battery Vcc so to keep keychain powered off when not in use.
 
 # Features of the keychain
-1. 
-
+1. Displays starting animation
+2. Can play stickman jump game
+3. Can be attached with keys
+4. User can paas time & avoid scrolling
+5. More features to be added...
 
 # BOM
 
