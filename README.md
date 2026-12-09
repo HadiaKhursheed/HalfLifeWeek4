@@ -19,6 +19,14 @@ Inner dimensions of the case=> 4.5cm (length), 2.8cm (width), 2.3cm (height)
 3. Battery (rechargable)=> to make keychain a low-power device.
 4. Switch=> connected at battery Vcc so to keep keychain powered off when not in use.
 
+# Firmware
+For firmware I added the game part to the repo. (**stickman_jump_game.ino**) \
+It uses one button to make the stickman jump & avoid the obstacles. \
+Its the bare bones of the project. 
+In **keychain_3D_case.mp4** is the case to place components. \
+In **keychain_game.mp4** is the game playing on the oled with the code **stickman_jump_game.ino**
+
+
 # Features of the keychain
 1. Displays starting animation
 2. Can play stickman jump game
