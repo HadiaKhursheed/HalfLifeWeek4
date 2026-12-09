@@ -21,7 +21,7 @@
 5. [2026-11-01: Maybe battery need some space and airflow to keep it safe. So i gave some openings in the 3D model.](#2026-11-01-maybe-battery-need-some-space-and-airflow-to-keep)
 6. [2026-11-01: Done done done with the designing.](#2026-11-01-done-done-done-with-the-designing)
 7. [2026-11-01: The game's function works perfectly.](#2026-11-01-the-games-function-works-perfectly)
-8. [2026-12-09: Work session](#2026-12-09-work-session)
+8. [2026-12-09: Making connection diagram on Canva because softwares used for circuit diagram making didn't have the components I will use. OLED display is done battery, ESP32-C6 & switch are left to make.](#2026-12-09-making-connection-diagram-on-canva-because-softwa)
 
 ## Design
 
@@ -101,8 +101,12 @@ The component inside the case will be soldered together and placed inside the en
 
 [Timelapse](https://lookout.hackclub.com/api/media/0f54feca-478b-4705-907d-1deeed074b86/video.mp4)
 
-### 2026-12-09: Work session
+### 2026-12-09: Making connection diagram on Canva because softwares used for circuit diagram making didn't have the components I will use. OLED display is done battery, ESP32-C6 & switch are left to make.
 
 **0.58h**
+
+Making connection diagram on Canva because softwares used for circuit diagram making didn't have the components I will use. OLED display is done battery, ESP32-C6 & switch are left to make.
+
+![Screenshot 2026-12-09 123237](https://halflife.hackclub-assets.com/sessions/ep1qMwQHWINzTUPCyrZHu5URMCP5PTJD/3fe1d91bb7e16731bf151d463894fe55950bf0bf7125b06f53bc9b934ee046bf.png)
 
 [Timelapse](https://lookout.hackclub.com/api/media/453da8e5-2f22-4faa-82a1-58ad22d751b9/video.mp4)
