@@ -11,7 +11,10 @@ Through this key-chain we can display cool animations and play simple games on i
 <img width="603" height="362" alt="Screenshot 2026-11-01 120505" src="https://github.com/user-attachments/assets/5c6ac66f-8c66-457c-ad1d-71d4febad473" />
 
 Outer dimensions of the case=> 5.1cm (length), 3.4cm (width), 2.6cm (height) \
-Inner dimensions of the case=> 4.5cm (length), 2.8cm (width), 2.3cm (height)
+Inner dimensions of the case=> 4.5cm (length), 2.8cm (width), 2.3cm (height) \
+Case for the keychain will be 3D printed. \
+The holes to hang the keychain from & USB-C hole is not in the 3D printable file because I will make those myself. \
+The case very small that fits ESP32-C6, battery and oled screen, that's why side holes can be problematic to print.
 
 # Components used in the key-chain
 1. OLED Display with buttons=> to play games & onboard buttons remove the hassle of designing a PCB.
@@ -22,9 +25,10 @@ Inner dimensions of the case=> 4.5cm (length), 2.8cm (width), 2.3cm (height)
 # Firmware
 For firmware I added the game part to the repo. (**stickman_jump_game.ino**) \
 It uses one button to make the stickman jump & avoid the obstacles. \
-Its the bare bones of the project. 
+Its the bare bones of the project. \
 In **keychain_3D_case.mp4** is the case to place components. \
 In **keychain_game.mp4** is the game playing on the oled with the code **stickman_jump_game.ino**
+
 
 
 # Features of the keychain
