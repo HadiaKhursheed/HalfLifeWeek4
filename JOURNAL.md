@@ -118,6 +118,10 @@ Making connection diagram on Canva because softwares used for circuit diagram ma
 
 Finalized the circuit diagram
 
+![Screenshot 2026-12-10 121734](https://halflife.hackclub-assets.com/sessions/ep1qMwQHWINzTUPCyrZHu5URMCP5PTJD/28e670e007676f63d17bf716858c0d67a9176aeeb8fbd61cd5bf68639ce56b27.png)
+
+![Screenshot 2026-12-10 114109](https://halflife.hackclub-assets.com/sessions/ep1qMwQHWINzTUPCyrZHu5URMCP5PTJD/29f1dd297a695c7a5c1f808b3856c4817de754a907f874dbb59c87d06ef39523.png)
+
 [Timelapse](https://lookout.hackclub.com/api/media/945a3899-9dde-44e0-a184-1393f2c7997d/video.mp4)
 
 [Timelapse](https://lookout.hackclub.com/api/media/cf2fc42a-0380-4dc8-b715-077124d9e8e0/video.mp4)
