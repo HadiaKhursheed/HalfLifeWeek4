@@ -22,7 +22,7 @@
 6. [2026-11-01: Done done done with the designing.](#2026-11-01-done-done-done-with-the-designing)
 7. [2026-11-01: The game's function works perfectly.](#2026-11-01-the-games-function-works-perfectly)
 8. [2026-12-09: Making connection diagram on Canva because softwares used for circuit diagram making didn't have the components I will use. OLED display is done battery, ESP32-C6 & switch are left to make.](#2026-12-09-making-connection-diagram-on-canva-because-softwa)
-9. [2026-12-10: Work session](#2026-12-10-work-session)
+9. [2026-12-10: Finalized the circuit diagram](#2026-12-10-finalized-the-circuit-diagram)
 
 ## Design
 
@@ -112,9 +112,11 @@ Making connection diagram on Canva because softwares used for circuit diagram ma
 
 [Timelapse](https://lookout.hackclub.com/api/media/453da8e5-2f22-4faa-82a1-58ad22d751b9/video.mp4)
 
-### 2026-12-10: Work session
+### 2026-12-10: Finalized the circuit diagram
 
 **0.38h**
+
+Finalized the circuit diagram
 
 [Timelapse](https://lookout.hackclub.com/api/media/945a3899-9dde-44e0-a184-1393f2c7997d/video.mp4)
 
