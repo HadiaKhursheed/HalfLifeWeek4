@@ -46,9 +46,10 @@ In **keychain_game.mp4** is the game playing on the oled with the code **stickma
 | [3.7V 500mAh Lipo Battery](https://makerbazar.in/products/kp-3-7v-500mah-lipo-battery-single-cell-lithium-polymer-battery) | 1 | $1.26 | $1.26 | 
 | [0.96In 12864 SSD1315 OLED I2C Display Module with 4 Buttons](https://makerbazar.in/products/0-96-inch-oled-i2c-display-with-buttons) | 1 | $2.62 | $2.62 | 
 | [Mini switch](https://makerbazar.in/products/mini-self-locking-torch-switch) | 1 | $0.38 | $0.38 | 
+| [Screws (M2-20mm)](https://makerbazar.in/products/m3-x-8mm-nuts-bolts-pack-of-10?variant=20274329878624) | 1 | $0.27 | $0.27 | 
 | [3D print](https://robu.in/product/3d-printing-service1/) | 1 | $0.74 | $0.74 | 
-| **Parts subtotal** | — | — | **$9.41** | 
+| **Parts subtotal** | — | — | **$9.68** | 
 | **Tax & shipping** | — | — | **$6.00** | 
-| **Total** | — | — | **$15.41** | 
+| **Total** | — | — | **$15.68** | 
 
 
