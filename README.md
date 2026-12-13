@@ -4,8 +4,7 @@
   <img src="https://github.com/user-attachments/assets/ee832937-fffd-4509-9812-c55de9f144ad" width="39%" />
 </p>
 
-<img width="500" height="350" alt="Gemini_Generated_Image_mrjhjtmrjhjtmrjh" src="https://github.com/user-attachments/assets/b4940cfb-25ea-4e1d-9e5c-beb55aa04369" />
-<img width="500" height="350" alt="Gemini_Generated_Image_sldn9psldn9psldn (1)" src="https://github.com/user-attachments/assets/9f609bf9-a971-4b01-a23d-be6505ae47a3" />
+
 
 Through this key-chain we can display cool animations and play simple games on it. Electronic components(oled display, ESP32-C6 & battery) are enclosed inside a 3D printed case.
 
