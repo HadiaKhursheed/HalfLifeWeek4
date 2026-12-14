@@ -23,7 +23,7 @@
 7. [2026-11-01: The game's function works perfectly.](#2026-11-01-the-games-function-works-perfectly)
 8. [2026-12-09: Making connection diagram on Canva because softwares used for circuit diagram making didn't have the components I will use. OLED display is done battery, ESP32-C6 & switch are left to make.](#2026-12-09-making-connection-diagram-on-canva-because-softwa)
 9. [2026-12-10: Finalized the circuit diagram](#2026-12-10-finalized-the-circuit-diagram)
-10. [2026-12-14: Work session](#2026-12-14-work-session)
+10. [2026-12-14: I remade the 3d printable case as previous one couldn't be assembled.](#2026-12-14-i-remade-the-3d-printable-case-as-previous-one-co)
 
 ## Design
 
@@ -127,8 +127,11 @@ Finalized the circuit diagram
 
 [Timelapse](https://lookout.hackclub.com/api/media/cf2fc42a-0380-4dc8-b715-077124d9e8e0/video.mp4)
 
-### 2026-12-14: Work session
+### 2026-12-14: I remade the 3d printable case as previous one couldn't be assembled.
 
 **0.75h**
+
+I remade the 3d printable case as previous one couldn't be assembled. 
+Now it works. I am updating the repo with manufacturing files
 
 [Timelapse](https://lookout.hackclub.com/api/media/a1ba20a9-17ec-48d0-b751-1f11a4e5fb97/video.mp4)
