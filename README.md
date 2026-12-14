@@ -1,5 +1,7 @@
 # Key Chain game display
 <p float="center">
+  <img width="722" height="436" alt="Screenshot 2026-12-14 122728" src="https://github.com/user-attachments/assets/895f5e72-a73e-4d29-9f27-00942100c660" />
+
   <img src="https://github.com/user-attachments/assets/4c9b1ee1-9c9e-4e87-9bfd-4e063a46d362"  width="39%" />
   <img src="https://github.com/user-attachments/assets/ee832937-fffd-4509-9812-c55de9f144ad" width="39%" />
 </p>
