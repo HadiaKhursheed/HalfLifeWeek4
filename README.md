@@ -1,6 +1,6 @@
 # Key Chain game display
 <p float="center">
-  <img width="722" height="436" alt="Screenshot 2026-12-14 122728" src="https://github.com/user-attachments/assets/895f5e72-a73e-4d29-9f27-00942100c660" />
+  <img width="722" height="436" alt="assembled in fusion" src="https://github.com/user-attachments/assets/895f5e72-a73e-4d29-9f27-00942100c660" />
 
   <img src="https://github.com/user-attachments/assets/4c9b1ee1-9c9e-4e87-9bfd-4e063a46d362"  width="39%" />
   <img src="https://github.com/user-attachments/assets/ee832937-fffd-4509-9812-c55de9f144ad" width="39%" />
@@ -12,7 +12,7 @@ Through this key-chain we can display cool animations and play simple games on i
 
 
 # Key-chain case (3D printed)
-<img width="603" height="362" alt="Screenshot 2026-11-01 120505" src="https://github.com/user-attachments/assets/5c6ac66f-8c66-457c-ad1d-71d4febad473" />
+<img width="603" height="362" alt="3D printed part" src="https://github.com/user-attachments/assets/5c6ac66f-8c66-457c-ad1d-71d4febad473" />
 
 Outer dimensions of the case=> 5.1cm (length), 3.4cm (width), 2.6cm (height) \
 Inner dimensions of the case=> 4.5cm (length), 2.8cm (width), 2.3cm (height) \
@@ -25,8 +25,7 @@ The case very small that fits ESP32-C6, battery and oled screen, that's why side
 2. ESP32-C6 dev board=> it controls the functioning of the OLED display & can connect battery as it contains charging circuit.
 3. Battery (rechargable)=> to make keychain a low-power device.
 4. Switch=> connected at battery Vcc so to keep keychain powered off when not in use.
-<img width="657" height="397" alt="connection diagram" src="https://github.com/user-attachments/assets/c1e72c09-4a7b-4ba2-8977-fff96a88232d" /> \
-(didn't connect wires now as I have to label pins too, I forgot that its too much work, I will update in build week please)
+<img width="635" height="385" alt="connection diagram" src="https://github.com/user-attachments/assets/ed77e945-5b8e-427d-957d-70ec092281a9" />
 
 # Firmware
 For firmware I added the game part to the repo. (**stickman_jump_game.ino**) \
